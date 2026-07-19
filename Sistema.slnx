@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Sistema.Datos/Sistema.Datos.csproj" Id="875f0284-8189-401d-b5a7-209ad1cd2897" />
+  <Project Path="Sistema.Entidad/Sistema.Entidad.csproj" Id="1fe73f63-c32e-4fef-adb0-27fea5774e66" />
+  <Project Path="Sistema.Negocios/Sistema.Negocios.csproj" Id="47547d17-0c73-4133-9f71-8179c1af24b8" />
+  <Project Path="Sistema.Presentacion/Sistema.Presentacion.csproj" Id="cc14d15d-1cfb-469f-a1cd-b9cb947fc01a" />
+</Solution>
